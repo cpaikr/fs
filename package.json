@@ -61,7 +61,7 @@
   "dependencies": {
     "@effect/platform-node-shared": "4.0.0-beta.98",
     "ajv": "8.20.0",
-    "effect": "4.0.0-beta.98"
+    "effect": "4.0.0-beta.103"
   },
   "devDependencies": {
     "@effect/language-service": "0.87.0",
